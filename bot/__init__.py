@@ -1,0 +1,3 @@
+"""
+Trading Signal Bot Package
+"""
